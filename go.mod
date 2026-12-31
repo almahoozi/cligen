@@ -1,5 +1,5 @@
 module github.com/almahoozi/cligen
 
-go 1.24.4
+go 1.25.0
 
-require golang.org/x/text v0.26.0
+require golang.org/x/text v0.39.0
